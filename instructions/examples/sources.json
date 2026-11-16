@@ -1,109 +1,123 @@
 [
   {
-    "photo_id": 763879343,
-    "observation_id": 414902175,
-    "photo_url": "https://www.inaturalist.org/photos/763879343",
-    "observation_url": "https://www.inaturalist.org/observations/414902175",
-    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763879343/original.jpg",
-    "observer_login": "oerknal",
-    "taxon": "Aurivillius fusca",
+    "photo_id": 764028369,
+    "observation_id": 414972513,
+    "photo_url": "https://www.inaturalist.org/photos/764028369",
+    "observation_url": "https://www.inaturalist.org/observations/414972513",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764028369/original.jpg",
+    "observer_login": "aparrot1",
+    "taxon": "Dryas iulia",
     "license_code": "cc0",
-    "checked_at": "2026-11-16T21:04:13+03:00",
-    "scenario": "Одна взрослая бабочка",
-    "file": "originals/01_763879343.jpg",
-    "sha256": "cbe925867bdaded3526dd4a9361c840af4bba2473aff6fb2a57b6cdbd0a8850e",
-    "example_text": "Одна рамка. Обведите бабочку целиком, включая видимые крылья, усики и лапки. Это ночная бабочка, она относится к тому же классу, что и дневные.",
+    "checked_at": "2026-11-16T21:33:06+03:00",
+    "scenario": "Расправленные крылья",
+    "file": "originals/01_764028369.jpg",
+    "sha256": "33612455e3679d2553ae517215124abe086bafc587c767a8a56fbd87f0781626",
+    "example_text": "Одна рамка охватывает оранжевую бабочку от кончика одного крыла до кончика другого. Включите тело и оба усика.",
     "boxes": [
       {
-        "left": 0.019,
-        "top": 0.16,
-        "width": 0.962,
-        "height": 0.663
+        "left": 0.055,
+        "top": 0.2,
+        "width": 0.85,
+        "height": 0.592
       }
     ]
   },
   {
-    "photo_id": 536836636,
-    "observation_id": 298053294,
-    "photo_url": "https://www.inaturalist.org/photos/536836636",
-    "observation_url": "https://www.inaturalist.org/observations/298053294",
-    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536836636/original.jpg",
+    "photo_id": 760750840,
+    "observation_id": 413152860,
+    "photo_url": "https://www.inaturalist.org/photos/760750840",
+    "observation_url": "https://www.inaturalist.org/observations/413152860",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760750840/original.jpg",
     "observer_login": "aparrot1",
-    "taxon": "Argynnis egleis",
+    "taxon": "Danaus gilippus",
     "license_code": "cc0",
-    "checked_at": "2026-11-16T21:04:13+03:00",
-    "scenario": "Несколько бабочек",
-    "file": "originals/02_536836636.jpg",
-    "sha256": "c62a3970447fa2c7fe01bcfb292f59f8e5054975dc9758a9ea3ff95b50e597c3",
-    "example_text": "Две рамки, по одной на каждую бабочку. Левая заходит за левый край, правая — за верхний и правый. Доведите рамку до границы снимка там, где объект обрезан.",
+    "checked_at": "2026-11-16T21:33:06+03:00",
+    "scenario": "Две бабочки",
+    "file": "originals/02_760750840.jpg",
+    "sha256": "baf75a8dd65c8c93b5a01460bab2654448cfb0881d1d5d442d8688669b09c18b",
+    "example_text": "Две особи сидят головами в разные стороны. Жёлтая рамка относится к бабочке с головой вверху, голубая — к бабочке с головой внизу. Рамки могут пересекаться.",
     "boxes": [
       {
-        "left": 0,
-        "top": 0.148,
-        "width": 0.446,
-        "height": 0.467
+        "left": 0.254,
+        "top": 0.165,
+        "width": 0.531,
+        "height": 0.479
       },
       {
-        "left": 0.625,
-        "top": 0,
-        "width": 0.375,
-        "height": 0.446
+        "left": 0.287,
+        "top": 0.389,
+        "width": 0.495,
+        "height": 0.611
       }
     ]
   },
   {
-    "photo_id": 764014271,
-    "observation_id": 414965888,
-    "photo_url": "https://www.inaturalist.org/photos/764014271",
-    "observation_url": "https://www.inaturalist.org/observations/414965888",
-    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764014271/original.jpg",
-    "observer_login": "dixiesommers",
-    "taxon": "Danaus plexippus",
+    "photo_id": 764172146,
+    "observation_id": 415042747,
+    "photo_url": "https://www.inaturalist.org/photos/764172146",
+    "observation_url": "https://www.inaturalist.org/observations/415042747",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764172146/original.jpg",
+    "observer_login": "bryon_paul",
+    "taxon": "Eurytides marcellus",
     "license_code": "cc0",
-    "checked_at": "2026-11-16T21:04:15+03:00",
-    "scenario": "Часть крыла закрыта листом",
-    "file": "originals/03_764014271.jpg",
-    "sha256": "665199944737df4781a0549b3ae4db00f94b4b72834b59f403fe595b31017324",
-    "example_text": "Одна рамка по видимым частям бабочки. Справа учтите тонкий усик на коричневом фоне. Нижнюю часть крыла за листом мысленно достраивать не нужно.",
+    "checked_at": "2026-11-16T21:33:06+03:00",
+    "scenario": "Бабочка среди листьев",
+    "file": "originals/03_764172146.jpg",
+    "sha256": "51ec70c33c20249dd8a5324bccc26e80241a970df69900c2356fac839099b468",
+    "example_text": "Найдите полосатую бабочку под соцветием. Обведите её одной рамкой, включая узкие хвостики на крыльях.",
     "boxes": [
       {
-        "left": 0.213,
-        "top": 0.184,
-        "width": 0.456,
-        "height": 0.286
+        "left": 0.41,
+        "top": 0.471,
+        "width": 0.261,
+        "height": 0.208
       }
     ]
   },
   {
-    "photo_id": 682691255,
-    "observation_id": 373549670,
-    "photo_url": "https://www.inaturalist.org/photos/682691255",
-    "observation_url": "https://www.inaturalist.org/observations/373549670",
-    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682691255/original.jpg",
-    "observer_login": "jeanpaulboerekamps",
-    "taxon": "Oecetis ochracea",
+    "photo_id": 763995193,
+    "observation_id": 414956228,
+    "photo_url": "https://www.inaturalist.org/photos/763995193",
+    "observation_url": "https://www.inaturalist.org/observations/414956228",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763995193/original.jpg",
+    "observer_login": "simontonge",
+    "taxon": "Colias crocea",
     "license_code": "cc0",
-    "checked_at": "2026-11-16T21:04:15+03:00",
-    "scenario": "Похожее насекомое",
-    "file": "originals/04_682691255.jpg",
-    "sha256": "5d25c2b699734322525ad50ff822b7c2fdba9dcd156b5e9aed373ba4886bcaf2",
-    "example_text": "Пустой список рамок. На сетке сидит ручейник со сложенными крыльями. Взрослых бабочек здесь нет.",
-    "boxes": []
+    "checked_at": "2026-11-16T21:33:06+03:00",
+    "scenario": "Перекрытие травой",
+    "file": "originals/04_763995193.jpg",
+    "sha256": "0ad21432946a66e4873546d3590007075c2ea57fe41023b292c6b9a6df49e561",
+    "example_text": "Травинки проходят перед жёлтой бабочкой. Обведите видимые части бабочки одной рамкой. Границу проводят по крайним видимым точкам.",
+    "boxes": [
+      {
+        "left": 0.177,
+        "top": 0.286,
+        "width": 0.622,
+        "height": 0.354
+      }
+    ]
   },
   {
-    "photo_id": 760100346,
-    "observation_id": 413027240,
-    "photo_url": "https://www.inaturalist.org/photos/760100346",
-    "observation_url": "https://www.inaturalist.org/observations/413027240",
-    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760100346/original.jpg",
-    "observer_login": "craigmartin",
-    "taxon": "Cryptogramma acrostichoides",
+    "photo_id": 763915754,
+    "observation_id": 414916078,
+    "photo_url": "https://www.inaturalist.org/photos/763915754",
+    "observation_url": "https://www.inaturalist.org/observations/414916078",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763915754/original.jpg",
+    "observer_login": "simon_oliver",
+    "taxon": "Xylocampa areola",
     "license_code": "cc0",
-    "checked_at": "2026-11-16T21:04:15+03:00",
-    "scenario": "Природный фон",
-    "file": "originals/05_760100346.jpg",
-    "sha256": "ce31337e0b0f8a48c624c1564801fd8d4836a04a2b848fd4727bca9c06b898ef",
-    "example_text": "Пустой список рамок. Изображение загрузилось: на нём камни и папоротник. При ошибке загрузки выберите в задании отдельный ответ.",
-    "boxes": []
+    "checked_at": "2026-11-16T21:33:06+03:00",
+    "scenario": "Слияние с фоном",
+    "file": "originals/05_763915754.jpg",
+    "sha256": "1f36741784df3efabb0df7220a65e9e8f83de7ddadfed44fbf066323c098c80c",
+    "example_text": "Серая ночная бабочка сидит на ветке. Проведите одну рамку по видимому контуру, включая лапки. Узор древесины помогает найти край крыла.",
+    "boxes": [
+      {
+        "left": 0.246,
+        "top": 0.25,
+        "width": 0.566,
+        "height": 0.593
+      }
+    ]
   }
 ]
