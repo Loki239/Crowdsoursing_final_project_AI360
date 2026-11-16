@@ -131,5 +131,21 @@
     "example_result": "review_required",
     "boxes": null,
     "display_note": "Учебная копия уменьшена до 80 пикселей по длинной стороне и увеличена для показа. Решение «на разбор» относится к показанной копии."
+  },
+  {
+    "photo_id": 336988680,
+    "observation_id": 192013064,
+    "taxon": "Lycus melanurus",
+    "observer_login": "andrewdeacon",
+    "photo_url": "https://www.inaturalist.org/photos/336988680",
+    "observation_url": "https://www.inaturalist.org/observations/192013064",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336988680/original.jpeg",
+    "license_code": "cc0",
+    "sha256": "a94f388ab5c38e00b289607f1b8a45c1cd7bece94a893f04d00e2633246e110a",
+    "checked_at": "2026-11-16T23:07:21+03:00",
+    "scenario": "Жук-краснокрыл",
+    "image": "images/net-winged-beetle.jpg",
+    "example_result": "no_adults",
+    "boxes": []
   }
 ]
