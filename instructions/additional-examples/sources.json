@@ -1,0 +1,135 @@
+[
+  {
+    "photo_id": 536836636,
+    "observation_id": 298053294,
+    "photo_url": "https://www.inaturalist.org/photos/536836636",
+    "observation_url": "https://www.inaturalist.org/observations/298053294",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536836636/original.jpg",
+    "taxon": "Argynnis egleis",
+    "observer_login": "aparrot1",
+    "license_code": "cc0",
+    "sha256": "c62a3970447fa2c7fe01bcfb292f59f8e5054975dc9758a9ea3ff95b50e597c3",
+    "checked_at": "2026-11-16T22:44:35+03:00",
+    "scenario": "Бабочки у границы кадра",
+    "image": "images/frame-edge.jpg",
+    "example_result": "boxes",
+    "boxes": [
+      {
+        "left": 0,
+        "top": 0.148,
+        "width": 0.446,
+        "height": 0.467
+      },
+      {
+        "left": 0.625,
+        "top": 0,
+        "width": 0.375,
+        "height": 0.446
+      }
+    ]
+  },
+  {
+    "photo_id": 763870359,
+    "observation_id": 414896809,
+    "photo_url": "https://www.inaturalist.org/photos/763870359",
+    "observation_url": "https://www.inaturalist.org/observations/414896809",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763870359/original.jpg",
+    "taxon": "Colotois pennaria",
+    "observer_login": "oecophylla",
+    "license_code": "cc0",
+    "sha256": "ff5605d9ff299756bc3b81e17abd9cb20ad986831481bc05f6462b89c993846c",
+    "checked_at": "2026-11-16T22:44:35+03:00",
+    "scenario": "Бабочка и её тень",
+    "image": "images/cast-shadow.jpg",
+    "example_result": "boxes",
+    "boxes": [
+      {
+        "left": 0.091,
+        "top": 0.111,
+        "width": 0.626,
+        "height": 0.69
+      }
+    ]
+  },
+  {
+    "photo_id": 682691255,
+    "observation_id": 373549670,
+    "photo_url": "https://www.inaturalist.org/photos/682691255",
+    "observation_url": "https://www.inaturalist.org/observations/373549670",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682691255/original.jpg",
+    "taxon": "Oecetis ochracea",
+    "observer_login": "jeanpaulboerekamps",
+    "license_code": "cc0",
+    "sha256": "5d25c2b699734322525ad50ff822b7c2fdba9dcd156b5e9aed373ba4886bcaf2",
+    "checked_at": "2026-11-16T22:44:35+03:00",
+    "scenario": "Похожее насекомое",
+    "image": "images/caddisfly.jpg",
+    "example_result": "no_adults",
+    "boxes": []
+  },
+  {
+    "photo_id": 615499906,
+    "observation_id": 338450246,
+    "photo_url": "https://www.inaturalist.org/photos/615499906",
+    "observation_url": "https://www.inaturalist.org/observations/338450246",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615499906/original.jpg",
+    "taxon": "Danaus plexippus",
+    "observer_login": "aparrot1",
+    "license_code": "cc0",
+    "sha256": "15762eb25742a0b7487ea861737fb5edc7e85dc17578479dbfb8a06d25844541",
+    "checked_at": "2026-11-16T22:44:37+03:00",
+    "scenario": "Гусеница",
+    "image": "images/caterpillar.jpg",
+    "example_result": "no_adults",
+    "boxes": []
+  },
+  {
+    "photo_id": 616554593,
+    "observation_id": 338983024,
+    "photo_url": "https://www.inaturalist.org/photos/616554593",
+    "observation_url": "https://www.inaturalist.org/observations/338983024",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616554593/original.jpg",
+    "taxon": "Danaus plexippus",
+    "observer_login": "aparrot1",
+    "license_code": "cc0",
+    "sha256": "59af041ccb5614d3d1fe47a183b3b5fdaf01c55d608df0788a6d91f896e2f071",
+    "checked_at": "2026-11-16T22:44:38+03:00",
+    "scenario": "Куколка",
+    "image": "images/chrysalis.jpg",
+    "example_result": "no_adults",
+    "boxes": []
+  },
+  {
+    "photo_id": 760100346,
+    "observation_id": 413027240,
+    "photo_url": "https://www.inaturalist.org/photos/760100346",
+    "observation_url": "https://www.inaturalist.org/observations/413027240",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760100346/original.jpg",
+    "taxon": "Cryptogramma acrostichoides",
+    "observer_login": "craigmartin",
+    "license_code": "cc0",
+    "sha256": "ce31337e0b0f8a48c624c1564801fd8d4836a04a2b848fd4727bca9c06b898ef",
+    "checked_at": "2026-11-16T22:44:35+03:00",
+    "scenario": "Природный фон",
+    "image": "images/background.jpg",
+    "example_result": "no_adults",
+    "boxes": []
+  },
+  {
+    "photo_id": 755178974,
+    "observation_id": 410603874,
+    "photo_url": "https://www.inaturalist.org/photos/755178974",
+    "observation_url": "https://www.inaturalist.org/observations/410603874",
+    "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755178974/original.jpg",
+    "taxon": "Macroglossum stellatarum",
+    "observer_login": "kh-c",
+    "license_code": "cc0",
+    "sha256": "fb10eb4c3c3cc7a33f279b2032a5873c6b8c70eba2cdb16e3a7eba747c29c430",
+    "checked_at": "2026-11-16T22:44:39+03:00",
+    "scenario": "Объект на плохо различимом снимке",
+    "image": "images/uncertain.jpg",
+    "example_result": "review_required",
+    "boxes": null,
+    "display_note": "Учебная копия уменьшена до 80 пикселей по длинной стороне и увеличена для показа. Решение «на разбор» относится к показанной копии."
+  }
+]
