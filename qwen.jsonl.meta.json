@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "main",
+  "prompt": "Find every adult butterfly or moth in this image. Do not include caterpillars, pupae, other insects or shadows. Return each one as a separate box covering its visible wings, body and antennae. Answer only with JSON: [{\"bbox_2d\": [x1, y1, x2, y2], \"label\": \"butterfly\"}]. If there are none, answer [].",
+  "max_side": 1024,
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "decoding": "greedy, max_new_tokens=512",
+  "exif_transpose": true,
+  "coords": "модель отдаёт 0..1000 от размера кадра -> делим на 1000",
+  "torch": "2.15.0"
+}

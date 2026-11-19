@@ -1,0 +1,10 @@
+{
+  "model": "IDEA-Research/grounding-dino-tiny",
+  "revision": "main",
+  "prompt": "butterfly.",
+  "min_score": 0.05,
+  "text_threshold": 0.05,
+  "device": "mps",
+  "exif_transpose": true,
+  "torch": "2.15.0"
+}
