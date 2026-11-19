@@ -66,9 +66,7 @@ def predict_photo(processor, path, row, output):
     candidates = []
     for prompt in PROMPTS:
         result = processor.predict(image, prompt)
-        for box, score, mask in zip(
-            result.detections.boxes, result.detections.scores, result.masks.data, strict=True
-        ):
+        for box, score, mask in zip(result.boxes, result.scores, result.masks, strict=True):
             left, top, right, bottom = map(float, box)
             if 0 <= left < right <= width and 0 <= top < bottom <= height:
                 candidates.append(((left, top, right, bottom), float(score), prompt, mask))
