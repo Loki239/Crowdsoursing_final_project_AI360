@@ -43,10 +43,8 @@ python3 models/qwen3vl8b/evaluate.py --gt data/role4_reference/annotations.jsonl
 Эталон — [разметка после ревью](../../data/role4_reference/annotations.jsonl): 397 фото, 268 рамок, 169 пустых кадров.
 
 <!-- RESULTS -->
-Прогон Qwen3-VL-8B ещё идёт. Метрики уже имеющихся в `main` прогонов на том же эталоне:
+## Результаты
 
-| Модель | Precision | Recall | F1 | Пустые кадры без рамок |
-| --- | ---: | ---: | ---: | ---: |
-| Qwen3-VL-2B (`qwen.jsonl`) | 0,732 | 0,948 | 0,826 | 80 / 169 |
-| Grounding DINO tiny, порог 0,35 (`dino_t035.jsonl`) | 0,558 | 0,910 | 0,692 | 25 / 169 |
-| Grounding DINO tiny, порог 0,25 (`dino_t025.jsonl`) | 0,444 | 0,925 | 0,601 | 3 / 169 |
+На 397 фото эталона: Precision 0,740, Recall 0,937, F1 0,827 (TP 251, FP 88, FN 17). 86 из 169 пустых кадров остались без рамок, 301 из 397 фото размечены полностью верно. Сравнение со всеми моделями — в [models/README.md](../README.md).
+
+Файлы в [results/](results/): `predictions.jsonl` — наша выборка, `metrics.txt` — метрики, `exam_raw.jsonl` — сырой ответ модели на экзаменационных фото, `exam_submission.jsonl` — файл для Контеста в формате шаблона курса.
