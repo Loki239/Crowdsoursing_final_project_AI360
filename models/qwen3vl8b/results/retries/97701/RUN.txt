@@ -1,0 +1,16 @@
+Повтор запускается из корня репозитория. Результат пишется в НОВЫЙ файл: qwen_detect.py пропускает уже присутствующие ID.
+
+1. Создать отдельное окружение Python 3.12 и установить версии из requirements.txt.
+2. Скачать веса с закреплённой ревизией:
+
+python -c 'from huggingface_hub import snapshot_download; snapshot_download("mlx-community/Qwen3-VL-8B-Instruct-4bit", revision="defcdea7cc7a4b0858fea563cbbce171d328e457", local_dir="models_cache/qwen3vl8b")'
+
+3. Повторить модель на сохранённом входном изображении:
+
+python models/qwen3vl8b/qwen_detect.py --model models_cache/qwen3vl8b --data models/qwen3vl8b/results/retries/97701/dataset.jsonl --images models/qwen3vl8b/results/retries/97701 --out /tmp/qwen97701-reproduced.jsonl --max-tokens 2048
+
+Промпт, EXIF, RGB, JPEG и нормализация рамок сохранены из исходного runner. Изображение в этой папке уже подготовлено download.py (длинная сторона 1600, JPEG quality=92); повторно сжимать его не нужно. Лимит ответа увеличен с 512 до 2048. Строгий парсер не извлекает частичные рамки из некорректного JSON.
+
+Исходный ответ с обрывом: original_response.jsonl. Полный ответ повторного прогона: retry_response.jsonl. Причина, версии, хеши и результаты проверки: receipt.json, model_manifest.json, requirements.txt.
+
+Координаты не редактируются вручную. После проверки завершённости нового ответа заменяется только запись photo_id=97701 в exam_raw.jsonl и пересобирается exam_submission.jsonl опубликованным make_submission.py. Остальные 399 строк должны оставаться побайтно прежними.

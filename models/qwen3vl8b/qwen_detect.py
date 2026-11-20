@@ -7,11 +7,12 @@ Usage:
   python qwen_detect.py --data data/dataset.jsonl --images images --out out/qwen_raw.jsonl [--limit N]
 Resumable: photos already present in --out are skipped.
 """
-import argparse, json, re, time
+import argparse, json, time
 from pathlib import Path
 
 from mlx_vlm import load, generate
 from mlx_vlm.prompt_utils import apply_chat_template
+from response_parser import parse
 
 PROMPT = (
     "Find every adult butterfly and every adult moth in this image (each individual insect separately). "
@@ -29,7 +30,10 @@ ap.add_argument("--out", required=True)
 ap.add_argument("--model", default="mlx-community/Qwen3-VL-8B-Instruct-4bit")
 ap.add_argument("--limit", type=int, default=0)
 ap.add_argument("--max-pixels", type=int, default=1024 * 1024)
+ap.add_argument("--max-tokens", type=int, default=512)
 args = ap.parse_args()
+if args.max_tokens <= 0:
+    ap.error("--max-tokens must be positive")
 
 rows = [json.loads(l) for l in open(args.data) if l.strip()]
 if args.limit:
@@ -53,25 +57,6 @@ if ip is not None:
 prompt = apply_chat_template(processor, config, PROMPT, num_images=1)
 
 
-def parse(text):
-    t = re.sub(r"```(?:json)?", "", text).strip()
-    m = re.search(r"\[.*\]", t, re.S)
-    if not m:
-        return []
-    try:
-        items = json.loads(m.group(0))
-    except json.JSONDecodeError:
-        # fall back: grab any 4-number groups
-        items = [{"bbox_2d": list(map(float, g))}
-                 for g in re.findall(r"\[\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)\s*\]", t)]
-    boxes = []
-    for it in items:
-        b = it.get("bbox_2d") if isinstance(it, dict) else it
-        if isinstance(b, list) and len(b) == 4:
-            boxes.append([float(v) for v in b])
-    return boxes
-
-
 with out.open("a") as f:
     for i, r in enumerate(rows):
         pid = r["photo_id"]
@@ -81,10 +66,20 @@ with out.open("a") as f:
         meta = json.loads((Path(args.images) / f"{pid}.json").read_text())
         W, H = meta["width"], meta["height"]
         t0 = time.time()
-        rec = {"photo_id": pid, "width": W, "height": H}
+        rec = {"photo_id": pid, "width": W, "height": H,
+               "processor_image_size": str(getattr(ip, "size", None)),
+               "processor_max_pixels": getattr(ip, "max_pixels", None)}
+        text = None
         try:
-            res = generate(model, processor, prompt, [str(img)], max_tokens=512, temperature=0.0, verbose=False)
+            res = generate(model, processor, prompt, [str(img)], max_tokens=args.max_tokens, temperature=0.0, verbose=False)
             text = res.text if hasattr(res, "text") else str(res)
+            rec["max_tokens"] = args.max_tokens
+            for field in ("generation_tokens", "prompt_tokens", "finish_reason"):
+                value = getattr(res, field, None)
+                if value is not None:
+                    rec[field] = value
+            if rec.get("finish_reason") == "length":
+                raise ValueError("Generation reached max_tokens before completion")
             norm = parse(text)
             boxes = []
             for x1, y1, x2, y2 in norm:
@@ -96,7 +91,7 @@ with out.open("a") as f:
                                   "width": round(x2 - x1, 4), "height": round(y2 - y1, 4)})
             rec.update(boxes=boxes, error=None, raw=text)
         except Exception as e:
-            rec.update(boxes=None, error=repr(e), raw=None)
+            rec.update(boxes=None, error=repr(e), raw=text)
         rec["seconds"] = round(time.time() - t0, 2)
         f.write(json.dumps(rec, ensure_ascii=False) + "\n")
         f.flush()
