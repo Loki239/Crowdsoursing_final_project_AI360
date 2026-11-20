@@ -1,0 +1,9 @@
+photos: 397  (missing in pred: 0)
+IoU threshold: 0.5
+TP=251  FP=88  FN=17
+Precision = 0.7404
+Recall    = 0.9366
+F1        = 0.8270
+mean IoU of matched = 0.8940
+photos fully correct = 301/397
+empty-GT photos predicted empty = 86/169
