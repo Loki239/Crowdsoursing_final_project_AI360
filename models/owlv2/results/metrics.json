@@ -1,0 +1,15 @@
+{
+  "photos": 400,
+  "reference_sha256": "1f69e38bbd62e277a5ce96cc6e2c778795cbfa684bd098f593e3df6da9062285",
+  "matching_iou": 0.5,
+  "predicted_boxes": 864,
+  "reference_boxes": 286,
+  "true_positives": 266,
+  "precision": 0.30787037037037035,
+  "recall": 0.9300699300699301,
+  "f1": 0.46260869565217394,
+  "negative_images_with_predictions": 109,
+  "photos_with_multiple_predictions": 182,
+  "multi_reference_photos": 18,
+  "multi_reference_two_matches": 11
+}
