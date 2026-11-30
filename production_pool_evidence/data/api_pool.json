@@ -1,0 +1,28 @@
+{
+  "id": "6871096",
+  "project_id": "11942",
+  "private_name": "Бабочки · первичная разметка",
+  "status": "CLOSED",
+  "last_close_reason": "COMPLETED",
+  "defaults": {
+    "default_overlap_for_new_task_suites": 1,
+    "default_overlap_for_new_tasks": 1
+  },
+  "reward_per_assignment": 0.9,
+  "assignment_max_duration_seconds": 600,
+  "last_started": "2026-11-19T10:53:00.065",
+  "last_stopped": "2026-11-19T16:44:30.079",
+  "source": {
+    "base_url": "https://tasks.yandex.ru/api/v1",
+    "read_operations": [
+      "GET /pools/6871096",
+      "GET /task-suites?pool_id=6871096",
+      "GET /assignments?pool_id=6871096"
+    ],
+    "captured_at_utc": "2026-11-30T17:31:00.017407+00:00",
+    "assignment_status_counts": {
+      "EXPIRED": 29,
+      "ACCEPTED": 240
+    }
+  }
+}

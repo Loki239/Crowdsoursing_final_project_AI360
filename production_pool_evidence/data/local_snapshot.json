@@ -1,0 +1,26 @@
+{
+  "prelaunch_audit": {
+    "checked_at": "2026-11-19T10:51:14.442468+00:00",
+    "verified_main_images": 400,
+    "main_page_count": 80,
+    "main_native_overlap": 3,
+    "control_photos": 25,
+    "bbox_iou_threshold": 0.85,
+    "control_gt_hidden": true
+  },
+  "pilot_after_manual_review": {
+    "total": 12,
+    "usable": 12,
+    "distinct_workers": 6,
+    "control_passed": 9,
+    "required": 12,
+    "checked_at": "2026-11-19T11:55:22.238600+00:00"
+  },
+  "pilot_control_review": {
+    "retired_control_ids": [
+      "765081679"
+    ],
+    "assignments_restored_for_aggregation": 3
+  },
+  "source_note": "Выгрузки API и локальный архив сведены по внутренним идентификаторам перед заменой идентификаторов ответов и исполнителей на псевдонимы."
+}

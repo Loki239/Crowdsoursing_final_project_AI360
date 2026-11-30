@@ -1,0 +1,90 @@
+{
+  "pool_id": "6871096",
+  "pool_default_overlap": 1,
+  "real_task_suites": 80,
+  "overlap_on_every_task_suite": 3,
+  "distinct_workers_per_task_suite": 3,
+  "workers_total": 22,
+  "accepted_page_answers": 240,
+  "native_control_tasks": 0,
+  "control_references_prepared": 25,
+  "retired_control_references": [
+    "763785710",
+    "765081679"
+  ],
+  "control_placements": 80,
+  "control_responses": 240,
+  "working_photos": 400,
+  "raw_working_votes": 1200,
+  "archived_local_checks": 240,
+  "archived_checks_revised": 20,
+  "archived_effective_check_reasons": {
+    "control_passed": 211,
+    "retired_control_after_review": 3,
+    "retired_control": 5,
+    "control_failed": 18,
+    "working_photo_needs_review": 3
+  },
+  "quality_replay_with_final_policy": {
+    "control_iou_threshold": 0.75,
+    "control_comparisons": {
+      "compared": 228,
+      "matched": 210,
+      "failed": 18
+    },
+    "page_results": {
+      "control_passed": 207,
+      "retired_control": 12,
+      "control_failed": 18,
+      "working_photo_needs_review": 3
+    },
+    "changes_vs_archived_effective_check": [
+      {
+        "archived": "control_passed",
+        "replay": "retired_control",
+        "pages": 4
+      },
+      {
+        "archived": "retired_control_after_review",
+        "replay": "retired_control",
+        "pages": 3
+      }
+    ]
+  },
+  "reproduced_working_aggregation": {
+    "agreement": 333,
+    "review_candidate": 40,
+    "single": 15,
+    "disagreement": 7,
+    "pending": 5
+  },
+  "working_photos_with_three_valid_votes": 332,
+  "manual_working_decisions": 27,
+  "example": {
+    "task_suite_id": "000068d838--6afee3aade2f694d5da007c7",
+    "batch_id": "main-v1-005-0e748089e0",
+    "control_photo_id": "765115766",
+    "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/765115766/original.jpg",
+    "control_iou_threshold": 0.75,
+    "answers": [
+      {
+        "answer_id": "answer_109",
+        "worker": "worker_04",
+        "iou": 0.919136,
+        "control_passed": true
+      },
+      {
+        "answer_id": "answer_147",
+        "worker": "worker_18",
+        "iou": 0.842157,
+        "control_passed": true
+      },
+      {
+        "answer_id": "answer_169",
+        "worker": "worker_20",
+        "iou": 0.702342,
+        "control_passed": false
+      }
+    ]
+  }
+}
